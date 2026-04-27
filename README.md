@@ -20,9 +20,8 @@ Before training, the model has no idea what to do with a handwritten image. Afte
 
 ## Why This Matters
 
-Math is a universal language. The same equation describes the same phenomenon whether it was written in a notebook in Burundi or Canada. But handwritten notes are hard to share, search, or publish.
 
-This kind of tool — converting handwriting to LaTeX automatically — could help students, researchers, and educators in resource-limited environments make their work shareable and publishable, instantly.
+This kind of tool, converting handwriting to LaTeX automatically, could help students, researchers, and educators in resource-limited environments make their work shareable and publishable, instantly.
 
 ---
 
