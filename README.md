@@ -167,6 +167,3 @@ processor.push_to_hub("your_username/gemma_4_lora", token="YOUR_HF_TOKEN")
 
 This notebook is based on Unsloth's open-source notebooks available on their Github account, licensed under [LGPL-3.0](https://github.com/unslothai/notebooks?tab=LGPL-3.0-1-ov-file#readme). The Gemma 4 model is released under the [Apache 2.0 license](https://www.apache.org/licenses/LICENSE-2.0).
 
----
-
-*Built by Cynthia Habonimana — [GitHub](https://github.com/buildwithcycy) · [LinkedIn](https://linkedin.com/in/cynthia-habonimana)*
