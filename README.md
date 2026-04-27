@@ -37,7 +37,7 @@ By working through this notebook, you will understand how to:
 
 ---
 
-## Key Concepts (Plain English)
+## Key Concepts
 
 **Gemma 4 E2B**
 Google's open-source AI model with 2 billion parameters. It can understand both images and text — making it "multimodal." The E2B variant is designed to be efficient enough to run on a laptop or free cloud GPU.
